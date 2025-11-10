@@ -1,0 +1,1 @@
+export default function MyReports() { return <div>My Reports Page</div> }
